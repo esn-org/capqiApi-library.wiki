@@ -24,11 +24,11 @@ Next, we will explain in detail each of the functions, the parameters accepted a
 > This function returns a list of all the available sectors
 
 
-|Parameter(s)|Description|
-|---|---|
+|Parameter(s)|
+|---|
 |No parameters needed|
 
-Execution:
+Execution
 ```php
 $sectors->get();
 ```
