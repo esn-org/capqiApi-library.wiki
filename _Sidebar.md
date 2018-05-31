@@ -1,4 +1,4 @@
-* [Home](/wiki)
+* [Home]()
 * Requirements
 * Installation
 * Classes
