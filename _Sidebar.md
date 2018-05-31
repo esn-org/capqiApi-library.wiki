@@ -7,5 +7,4 @@
   * Endpoints
     * Employers
     * Sectors
-    * Functions
 * Examples
