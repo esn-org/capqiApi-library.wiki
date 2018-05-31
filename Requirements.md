@@ -8,4 +8,4 @@ Once we have them, we will be able to proceed with the installation.
 For installing the library in our website, any server with the following requirements is valid:
 * PHP 5.6.x or higher 
 
-Also, it is needed `Composer` for the installation of this library
+Also, `Composer` **is required as well** for the installation of this library, but is not 100% needed in the server.
