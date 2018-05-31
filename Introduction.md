@@ -1,6 +1,6 @@
-* [What is CAPQI?](#what-is-capqi?)
-* [What is this library for?](#what-is-this-library-for?)
-* [How do I use the library?](#how-do-i-use-the-library?)
+* [What is CAPQI?](#what-is-capqi)
+* [What is this library for?](#what-is-this-library-for)
+* [How do I use the library?](#how-do-i-use-the-library)
 
 ## What is CAPQI?
 
