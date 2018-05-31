@@ -1,6 +1,6 @@
 * [Home]()
-* [Requirements](requirements)
-* Installation
+* [Requirements](Requirements)
+* [Installation](Installation)
 * Classes
   * Authentication
     * BasicAuth
