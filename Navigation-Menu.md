@@ -1,0 +1,11 @@
+* [Introduction](introduction)
+* Requirements
+* Installation
+* Classes
+  * Authentication
+    * BasicAuth
+  * Endpoints
+    * Employers
+    * Sectors
+    * Functions
+* Examples
