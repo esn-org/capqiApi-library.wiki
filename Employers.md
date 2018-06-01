@@ -33,7 +33,7 @@ Next, we will explain in detail each of the functions, the parameters accepted a
 |----|----|----|
 |Id\*|String|The ID of the employer we want to get the imformation|
 
-> Parameters with * are mandatory. Otherwise, you can omit it and the default value will be used
+> Parameter with * is mandatory. Otherwise, you can omit it and the default value will be used
 
 #### Execution
 
@@ -46,11 +46,11 @@ $employers->get('ID_EMPLOYER');
 ```php
 Array ( 
   //Type of the response
-  [type]  => STRING,
+  'type'  => STRING,
   //Number of values returned in this response (inside data array)
-  [total] => INTEGER, 
+  'total' => INTEGER, 
   //Each element of this array is again an array following explained
-  [data]  => ARRAY(Array),
+  'data'  => ARRAY(Array),
 )
 ```
 Structure of each element inside `data` index in the response
@@ -102,11 +102,11 @@ $employers->getList();
 ```php
 Array ( 
   //Type of the response
-  [type]  => STRING,
+  'type'  => STRING,
   //Number of values returned in this response (inside data array)
-  [total] => INTEGER, 
+  'total' => INTEGER, 
   //Each element of this array is again an array following explained
-  [data]  => ARRAY(Array),
+  'data'  => ARRAY(Array),
 )
 ```
 Structure of each element inside `data` index in the response
@@ -136,7 +136,7 @@ In the examples page there is code available for this function
 |page|Integer|1|The page we want to get the list of employers from|
 |items|Integer|15|The number of items (employers) we want to get|
 
-> Parameters with * are mandatory. Otherwise, you can omit it and the default value will be used
+> Parameter with * is mandatory. Otherwise, you can omit it and the default value will be used
 
 #### Execution
 
@@ -148,11 +148,11 @@ $employers->getListPage();
 ```php
 Array ( 
   //Type of the response
-  [type]  => STRING,
+  'type'  => STRING,
   //Number of values returned in this response (inside data array)
-  [total] => INTEGER, 
+  'total' => INTEGER, 
   //Each element of this array is again an array following explained
-  [data]  => ARRAY(Array),
+  'data'  => ARRAY(Array),
 )
 ```
 Structure of each element inside `data` index in the response
@@ -164,5 +164,107 @@ Structure of each element inside `data` index in the response
 |country_code|String (2-digits ISO code)|
 |country_name|String|
 |average_ratings|Float|
+
+In the examples page there is code available for this function
+
+***
+
+## put()
+
+#### Description
+> This function creates a new employer with the information submitted
+
+
+#### Parameter(s)
+|Key|Type|Description|
+|----|----|----|
+|name\*|String|The name of the employer to create|
+|sector\*|Integer|The sector where the employer operates on (from the sector list)|
+|country\*|String|The country code (2-digits ISO format) of the country where the employer is from|
+
+> Parameter with * is mandatory. Otherwise, you can omit it and the default value will be used
+
+#### Execution
+
+```php
+$employers->put('NAME', VALUE, 'COUNTRY_CODE');
+```
+
+#### Response
+```php
+Array ( 
+  //Type of the response. Possible values are 'response' OR 'error'
+  'type'  => STRING,
+  //Number of values returned in this response (inside data array)
+  'total' => INTEGER, 
+  //Each element of this array is again an array following explained
+  'data'  => ARRAY(Array),
+  //If type is 'response', then 'data' is replaced by 'message' and contains the error message
+  'message' => STRING,
+)
+```
+Structure of each element inside `data` index in the response
+
+|Key|Value|
+|----|----|
+|tw_id|String|
+|name|String|
+|created_at|Date|
+|updated_at|Date|
+|logo_url|String|
+|sector_id|Integer|
+|sector_name|String|
+|career_link|String\|Empty|
+|employer_label|String\|Empty|
+|employer_label_url|String\|Empty|
+
+In the examples page there is code available for this function
+
+
+
+***
+
+## search()
+
+#### Description
+> This function performs a search inside the employers according to the selected parameters
+
+
+#### Parameter(s)
+|Key|Type|Description|
+|----|----|----|
+|parameters\*|Array|Parameters for the search. Supported keys are: 'employer_name', 'country_code' (you can use any of them or both together)|
+
+> Parameter with * is mandatory. Otherwise, you can omit it and the default value will be used
+
+#### Execution
+
+```php
+$employers->search(['country_code' => 'BE']);
+```
+
+#### Response
+```php
+Array ( 
+  //Type of the response. Possible values are 'response' OR 'error'
+  'type'  => STRING,
+  //Number of values returned in this response (inside data array)
+  'total' => INTEGER, 
+  //Each element of this array is again an array following explained
+  'data'  => ARRAY(Array),
+  //If type is 'response', then 'data' is replaced by 'message' and contains the error message
+  'message' => STRING,
+)
+```
+Structure of each element inside `data` index in the response
+
+|Key|Value|
+|----|----|
+|tw_id|String|
+|employer_name|String|
+|country_code|String (2-digits ISO code)|
+|country_name|String|
+|average_ratings|Float|
+
 
 In the examples page there is code available for this function
