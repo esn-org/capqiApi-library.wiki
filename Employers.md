@@ -31,7 +31,7 @@ Next, we will explain in detail each of the functions, the parameters accepted a
 #### Parameter(s)
 |Key|Type|Description|
 |----|----|----|
-|Id\*|String|The ID of the employer we want to get the imformation|
+|Id\*|String|The ID of the employer we want to get the information|
 
 > Parameter with * is mandatory. Otherwise, you can omit it and the default value will be used
 
