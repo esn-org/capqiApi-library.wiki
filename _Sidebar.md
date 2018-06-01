@@ -2,7 +2,7 @@
 * [Requirements](Requirements)
 * [Installation](Installation)
 * Classes
-  * Authentication
+  * [Authentication](Authentication)
     * [BasicAuth](BasicAuth)
   * Endpoints
     * [Employers](Employers)
