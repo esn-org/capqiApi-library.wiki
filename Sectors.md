@@ -35,11 +35,11 @@ $sectors->get();
 ```php
 Array ( 
   //Type of the response
-  [type]  => STRING,
+  'type'  => STRING,
   //Number of values returned in the data index
-  [total] => INTEGER, 
+  'total' => INTEGER, 
   //Each element of this array is again an array following explained
-  [data]  => ARRAY(Array),
+  'data'  => ARRAY(Array),
 )
 ```
 Structure of each element inside `data` index in the response
