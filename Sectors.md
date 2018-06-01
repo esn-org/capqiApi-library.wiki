@@ -33,6 +33,17 @@ Execution
 $sectors->get();
 ```
 
-Returned data
-
+Response
+```php
+Array ( 
+  [type]  => STRING,  //Type of the response
+  [total] => INTEGER, //Number of values returned in the data index
+  [data]  => ARRAY(Array),   //Each element of this array is again an array following explained
+)
+```
+Structure of each element inside `data` index in the response
+|Key|Value|
+|---|---|
+|id|Integer|
+|name|String|
 
