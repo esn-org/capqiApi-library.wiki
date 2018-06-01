@@ -178,9 +178,12 @@ In the examples page there is code available for this function
 > Parameter with * is mandatory. Otherwise, you can omit it and the default value will be used
 
 #### Execution
+```php
+//The function is not called directly. It has to be initialized from the declaration of the Auth class
+$apiAuth = new CapqiAuth();
+$auth    = $apiAuth->newAuth(array('email'=> EMAIL, 'password'=> PASSWORD), 'BasicAuth');
 ```
-The function is not called directly. It has to be initialized from the declaration of the Auth class.
-```
+Check the [Authentication](Authentication) page for more info
 
 ***
 
