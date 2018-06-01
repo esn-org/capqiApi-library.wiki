@@ -3,7 +3,7 @@
 * [Installation](Installation)
 * Classes
   * Authentication
-    * BasicAuth
+    * [BasicAuth](BasicAuth)
   * Endpoints
     * [Employers](Employers)
     * [Sectors](Sectors)
