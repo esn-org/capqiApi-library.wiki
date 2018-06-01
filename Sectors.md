@@ -20,20 +20,18 @@ Next, we will explain in detail each of the functions, the parameters accepted a
 
 ## get()
 
-
+#### Description
 > This function returns a list of all the available sectors
 
+#### Parameter(s)
+>No parameters needed
 
-|Parameter(s)|
-|---|
-|No parameters needed|
-
-Execution
+#### Execution
 ```php
 $sectors->get();
 ```
 
-Response
+#### Response
 ```php
 Array ( 
   //Type of the response
