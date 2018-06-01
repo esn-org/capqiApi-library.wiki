@@ -5,6 +5,6 @@
   * Authentication
     * BasicAuth
   * Endpoints
-    * Employers
+    * [Employers](Employers)
     * [Sectors](Sectors)
 * Examples
