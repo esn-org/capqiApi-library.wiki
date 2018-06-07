@@ -93,7 +93,7 @@ Array (
 
 ***
 
-## [getList()](https://github.com/esn-org/capqiApi-library/wiki/Employers#getlist)
+## [getList()](Employers#getlist)
 
 #### Execution
 
@@ -123,12 +123,12 @@ Array (
 
 ***
 
-## [getListPage()](https://github.com/esn-org/capqiApi-library/wiki/Employers#getListPage)
+## [getListPage()](Employers#getListPage)
 
 ***
 
-## [put()](https://github.com/esn-org/capqiApi-library/wiki/Employers#put)
+## [put()](Employers#put)
 
 ***
 
-## [search()](https://github.com/esn-org/capqiApi-library/wiki/Employers#search)
+## [search()](Employers#search)
