@@ -230,7 +230,7 @@ Array (
       [country_code] => BE 
       [country_name] => Belgium 
       [average_ratings] => 4.2
-   )
- )
+    )
+  )
 ) 
 ```
