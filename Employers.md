@@ -83,7 +83,7 @@ In the examples page there is code available for this function
 
 ***
 
- getList()
+## getList()
 
 #### Description
 > This function returns the list with all the employers
