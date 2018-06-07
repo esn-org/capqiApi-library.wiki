@@ -6,7 +6,7 @@
 
 ***
 
-## [get()](https://github.com/esn-org/capqiApi-library/wiki/Employers#get)
+## [get()](Employers#get)
 
 #### Example 1:
 
