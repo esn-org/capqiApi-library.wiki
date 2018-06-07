@@ -10,7 +10,7 @@ As we can see, we need as second parameter the `$auth` object that is returned a
 If there is no errors, after executing the previous code, we will have the object `$employers` and access to the following functions:
 
 * [get()](#get)
-* [getList()](#getList)
+* [getList()](#getlist)
 * [getListPage()](#getlistpage)
 * [put()](#put)
 * [search()](#search)
