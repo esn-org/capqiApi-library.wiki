@@ -92,7 +92,7 @@ Array (
 
 #### Response
 
-```php
+```
 Array ( 
   [type]  => response 
   [total] => 387 
