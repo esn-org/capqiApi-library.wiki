@@ -79,18 +79,6 @@ Array (
 ```
 
 
-#### Example N:
-
-```php
-
-```
-#### Response
-
-```php
-
-```
-
-
 ***
 
 ## [getList()](Employers#getlist)
@@ -107,7 +95,7 @@ Array (
 ```php
 Array ( 
   [type]  => response 
-  [total] => 5 
+  [total] => 387 
   [data]  => Array ( 
     [0] => Array ( 
       [tw_id] => internsgopro_be 
@@ -117,13 +105,102 @@ Array (
       [average_ratings] => 4.2 ) 
     [1] => Array ( ... )
     ...
-    [4] => Array ( ... )
+    [386] => Array ( ... )
+  )
 )
 ```
 
 ***
 
 ## [getListPage()](Employers#getListPage)
+#### Example 1:
+
+```php
+  $list = $employers->getListPage(0));
+  print_r($list);
+```
+#### Response
+
+```
+Array ( 
+  [type] => error 
+  [message] => Page cannot be lower than 1.
+)
+```
+
+#### Example 2:
+
+```php
+  $list = $employers->getListPage());
+  print_r($list);
+```
+#### Response
+```
+Array ( 
+  [type] => response [total] => 15 
+  [data] => Array ( 
+    [0] => Array ( 
+      [tw_id] => internsgopro_be 
+      [employer_name] => InternsGoPro 
+      [country_code] => BE 
+      [country_name] => Belgium [average_ratings] => 4.2 )
+    [1] => Array ( )
+    ...
+    [14] => Array ( ) )
+  [page_info] => Array ( 
+    [page] => 1 
+    [total_pages] => 26 
+    [total_records] => 387 
+    [records_per_page] => 25
+  ) 
+) 
+```
+
+#### Example 3:
+
+```php
+  $list = $employers->getListPage(2));
+  print_r($list);
+```
+#### Response
+
+```
+Array ( 
+  [type] => response [total] => 15 
+  [data] => Array ( 
+    [0] => Array ( 
+      [tw_id] => internsgopro_be 
+      [employer_name] => InternsGoPro 
+      [country_code] => BE 
+      [country_name] => Belgium [average_ratings] => 4.2 )
+    [1] => Array ( )
+    ...
+    [14] => Array ( ) )
+  [page_info] => Array ( 
+    [page] => 2 
+    [total_pages] => 26 
+    [total_records] => 387 
+    [records_per_page] => 25
+  )
+) 
+
+```
+
+#### Example 4:
+
+```php
+  $list = $employers->getListPage(999));
+  print_r($list);
+```
+#### Response
+
+```
+Array ( 
+  [type] => error 
+  [message] => Page requested doesn't exist. 
+) 
+```
+
 
 ***
 
