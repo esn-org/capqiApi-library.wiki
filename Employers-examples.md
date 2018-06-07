@@ -209,3 +209,28 @@ Array (
 ***
 
 ## [search()](Employers#search)
+
+#### Example 1:
+
+```php
+  $search = ['employer_name' => 'InternsGoPro'];
+  $list = $employers->search($search);
+  print_r($list);
+```
+#### Response
+
+```
+Array ( 
+  [type] => response 
+  [total] => 1 
+  [data] => Array (
+    [0] => Array (
+      [tw_id] => internsgopro_be 
+      [employer_name] => InternsGoPro 
+      [country_code] => BE 
+      [country_name] => Belgium 
+      [average_ratings] => 4.2
+   )
+ )
+) 
+```
