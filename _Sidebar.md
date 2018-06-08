@@ -8,5 +8,6 @@
     * [Employers](Employers)
     * [Sectors](Sectors)
 * Examples
+  * [Authentication examples](Authentication-examples)
   * [Employers examples](Employers-examples)
   * [Sectors examples](Sectors-examples)
