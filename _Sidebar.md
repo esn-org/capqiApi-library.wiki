@@ -9,3 +9,4 @@
     * [Sectors](Sectors)
 * Examples
   * [Employers examples](Employers-examples)
+  * [Sectors examples](Sectors-examples)
