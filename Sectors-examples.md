@@ -11,6 +11,8 @@
   print_r($list);
 ```
 #### Response
+
+```
 Array (
   [type] => response 
   [total] => 152 
@@ -26,7 +28,4 @@ Array (
     ) 
   ) 
 )
-
-```
-
 ```
