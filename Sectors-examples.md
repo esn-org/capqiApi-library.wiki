@@ -21,7 +21,7 @@ Array (
       [id]   => 1 
       [name] => Accounting) 
     [1]   => Array ( ... ) 
-    [...] => Array ( ... ) 
+    ... 
     [151] => Array ( 
       [id]   => 152 
       [name] => Charities 
