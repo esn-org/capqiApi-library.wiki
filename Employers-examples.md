@@ -14,7 +14,7 @@
   $list = $employers->get('internsgopro_be');
   print_r($list);
 ```
-#### Response
+###### Response
 
 
 ```
@@ -53,7 +53,7 @@ Array (
   $list = $employers->get('');
   print_r($list);
 ```
-#### Response
+###### Response
 
 ```
 Array ( 
@@ -69,7 +69,7 @@ Array (
   $list = $employers->get('foo');
   print_r($list);
 ```
-#### Response
+###### Response
 
 ```
 Array (
@@ -83,14 +83,14 @@ Array (
 
 ## [getList()](Employers#getlist)
 
-#### Execution
+#### Example 1:
 
 ```php
   $list = $employers->getList();
   print_r($list);
 ```
 
-#### Response
+###### Response
 
 ```
 Array ( 
@@ -119,8 +119,7 @@ Array (
   $list = $employers->getListPage(0));
   print_r($list);
 ```
-#### Response
-
+###### Response
 ```
 Array ( 
   [type] => error 
@@ -134,7 +133,7 @@ Array (
   $list = $employers->getListPage());
   print_r($list);
 ```
-#### Response
+###### Response
 ```
 Array ( 
   [type] => response [total] => 15 
@@ -162,7 +161,7 @@ Array (
   $list = $employers->getListPage(2));
   print_r($list);
 ```
-#### Response
+###### Response
 
 ```
 Array ( 
@@ -192,7 +191,7 @@ Array (
   $list = $employers->getListPage(999));
   print_r($list);
 ```
-#### Response
+###### Response
 
 ```
 Array ( 
@@ -217,7 +216,7 @@ Array (
   $list = $employers->search($search);
   print_r($list);
 ```
-#### Response
+###### Response
 
 ```
 Array ( 
