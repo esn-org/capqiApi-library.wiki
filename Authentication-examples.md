@@ -13,18 +13,21 @@
 #### Example 1:
 
 ```php
+$lang = $auth->getApiLang();
+printf('Lang of the API is: %s', $lang);
 ```
-#### Response
+###### Response
 
 
 ```
+Lang of the API is: en
 ```
 
 #### Example N:
 
 ```php
 ```
-#### Response
+###### Response
 
 
 ```
