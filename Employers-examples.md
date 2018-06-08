@@ -51,7 +51,7 @@ Array (
 
 ```php
   $list = $employers->get('');
-  print_r = $list;
+  print_r($list);
 ```
 #### Response
 
@@ -67,7 +67,7 @@ Array (
 
 ```php
   $list = $employers->get('foo');
-  print_r = $list;
+  print_r($list);
 ```
 #### Response
 
