@@ -10,7 +10,7 @@
   $list = $sectors->get();
   print_r($list);
 ```
-#### Response
+###### Response
 
 ```
 Array (
