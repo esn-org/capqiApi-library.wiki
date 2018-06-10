@@ -19,7 +19,8 @@ Array (
   [data] => Array ( 
     [0] => Array ( 
       [id]   => 1 
-      [name] => Accounting) 
+      [name] => Accounting
+    )
     [1]   => Array ( ... ) 
     ... 
     [151] => Array ( 
