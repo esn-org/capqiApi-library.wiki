@@ -102,7 +102,8 @@ Array (
       [employer_name]   => InternsGoPro 
       [country_code]    => BE 
       [country_name]    => Belgium 
-      [average_ratings] => 4.2 ) 
+      [average_ratings] => 4.2 
+    ) 
     [1] => Array ( ... )
     ...
     [386] => Array ( ... )
@@ -142,10 +143,12 @@ Array (
       [tw_id] => internsgopro_be 
       [employer_name] => InternsGoPro 
       [country_code] => BE 
-      [country_name] => Belgium [average_ratings] => 4.2 )
+      [country_name] => Belgium [average_ratings] => 4.2 
+    )
     [1] => Array ( )
     ...
-    [14] => Array ( ) )
+    [14] => Array ( ) 
+  )
   [page_info] => Array ( 
     [page] => 1 
     [total_pages] => 26 
@@ -171,10 +174,12 @@ Array (
       [tw_id] => internsgopro_be 
       [employer_name] => InternsGoPro 
       [country_code] => BE 
-      [country_name] => Belgium [average_ratings] => 4.2 )
+      [country_name] => Belgium [average_ratings] => 4.2 
+    )
     [1] => Array ( )
     ...
-    [14] => Array ( ) )
+    [14] => Array ( ) 
+  )
   [page_info] => Array ( 
     [page] => 2 
     [total_pages] => 26 
