@@ -10,7 +10,7 @@
 ***
 
 ## [getApiLang()](BasicAuth#getapilang)
-#### Example 1:
+#### Example 1: retrieve the language code the API connection has been set to.
 
 ```php
 $lang = $auth->getApiLang();
@@ -24,7 +24,7 @@ Lang of the API is: en
 
 
 ## [getApiNewReviewUrl()](BasicAuth#getapinewreviewurl)
-#### Example 1:
+#### Example 1: retrieve the review URL.
 
 ```php
 $res = $auth->getApiNewReviewUrl();
@@ -36,7 +36,7 @@ print_r ($res);
 https://transparencyatwork.org/partners/{YOUR-PARTNER-ID}/reviews/new
 ```
 ## [getApiMail()](BasicAuth#getapimail)
-#### Example 1:
+#### Example 1: retrieve the email used to authenticate this API connection.
 
 ```php
 $res = $auth->getApiMail();
@@ -51,7 +51,7 @@ print_r ($res);
 
 
 ## [getApiPartnerId()](BasicAuth#getapipartnerid)
-#### Example 1:
+#### Example 1: retrieve the partner ID.
 
 ```php
 $res = $auth->getApiPartnerid();
@@ -66,7 +66,7 @@ print_r ($res);
 
 
 ## [getApiToken()](BasicAuth#getapitoken)
-#### Example 1:
+#### Example 1: retrieve the connection access token.
 
 ```php
 $res = $auth->getApiToken();
@@ -96,7 +96,7 @@ print_r ($res);
 
 
 ## [initialize()](BasicAuth#initialize)
-#### Example 1:
+#### Example 1: result of a valid authentication.
 
 ```php
 $apiauth = new CapqiAuth();
@@ -104,6 +104,7 @@ $auth    = $apiauth->newAuth(array('email'=> {VALID_EMAIL}, 'password'=> {VALID_
 var_dump($auth);
 ```
 ###### Response
+And this is the content of the object that handles the connection authentication.
 
 
 ```
@@ -121,7 +122,8 @@ object(Capqi\Auth\BasicAuth)[3]
   protected '_debug' => boolean false
 ```
 
-#### Example 2:
+#### Example 2: result of an invalid authentication (wrong email or password).
+
 
 ```php
 $apiauth = new CapqiAuth();
@@ -129,6 +131,7 @@ $auth    = $apiauth->newAuth(array('email'=> {WRONG_EMAIL}, 'password'=> {WRONG_
 var_dump($auth);
 ```
 ###### Response
+And this is the content of the object that handles the connection authentication.
 
 
 ```
@@ -146,16 +149,16 @@ object(Capqi\Auth\BasicAuth)[3]
   protected '_debug' => boolean false
 ```
 
-#### Example 3:
+#### Example 3: result of an invalid authentication initialized with a not supported language.
 
 ```php
 $apiauth = new CapqiAuth();
-$auth    = $apiauth->newAuth(array('email'=> $email, 'password'=> $pass, 'lang' => 'it', 'access_token'=>$at), 'BasicAuth');
+$auth    = $apiauth->newAuth(array('email'=> 'VALID_EMAIL', 'password'=> 'VALID_PASSWORD', 'lang' => 'it', 'access_token'=>$at), 'BasicAuth');
 $lang = $auth->getApiLang();
 printf('Lang of the API is: %s', $lang);
 ```
 ###### Response
-
+In case of unsupported language, the connection defaults to English.
 
 ```
 Lang of the API is: en
@@ -163,7 +166,7 @@ Lang of the API is: en
 
 
 ## [isValidAuth()](BasicAuth#isvalidauth)
-#### Example 1:
+#### Example 1: check authentication of a valid connection.
 
 ```php
 $apiauth = new CapqiAuth();
@@ -172,14 +175,14 @@ $res = $auth->isValidAuth();
 print_r($res);
 ```
 ###### Response
-
+Authentication is successful
 
 ```
 1
 ```
 
 
-#### Example 2:
+#### Example 2: check authentication of an invalid connection.
 
 ```php
 $apiauth = new CapqiAuth();
@@ -188,6 +191,7 @@ $res = $auth->isValidAuth();
 print_r($res);
 ```
 ###### Response
+Authentication failed.
 
 
 ```
