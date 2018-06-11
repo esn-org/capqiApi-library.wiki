@@ -146,6 +146,21 @@ object(Capqi\Auth\BasicAuth)[3]
   protected '_debug' => boolean false
 ```
 
+#### Example 3:
+
+```php
+$apiauth = new CapqiAuth();
+$auth    = $apiauth->newAuth(array('email'=> $email, 'password'=> $pass, 'lang' => 'it', 'access_token'=>$at), 'BasicAuth');
+$lang = $auth->getApiLang();
+printf('Lang of the API is: %s', $lang);
+```
+###### Response
+
+
+```
+Lang of the API is: en
+```
+
 
 ## [isValidAuth()](BasicAuth#isvalidauth)
 #### Example 1:
