@@ -8,7 +8,7 @@
 
 ## [get()](Employers#get)
 
-#### Example 1:
+#### Example 1: retrieve data from a given employer by its ID.
 
 ```php
   $list = $employers->get('internsgopro_be');
@@ -47,14 +47,14 @@ Array (
 ) 
 ```
 
-#### Example 2:
+#### Example 2: attempt to call the get method with an empty argument.
 
 ```php
   $list = $employers->get('');
   print_r($list);
 ```
 ###### Response
-
+Note that it does not results in an error, but an empty data array.
 ```
 Array ( 
   [type]  => response 
@@ -63,13 +63,15 @@ Array (
 ) 
 ```
 
-#### Example 3:
+#### Example 3: attempt to call the get method with a non-existent employer ID.
+
 
 ```php
   $list = $employers->get('foo');
   print_r($list);
 ```
 ###### Response
+Note that this does result into an error.
 
 ```
 Array (
@@ -83,7 +85,7 @@ Array (
 
 ## [getList()](Employers#getlist)
 
-#### Example 1:
+#### Example 1: retrieve the data from all employers.
 
 ```php
   $list = $employers->getList();
@@ -114,51 +116,9 @@ Array (
 ***
 
 ## [getListPage()](Employers#getListPage)
-#### Example 1:
 
-```php
-  $list = $employers->getListPage(0));
-  print_r($list);
-```
-###### Response
-```
-Array ( 
-  [type] => error 
-  [message] => Page cannot be lower than 1.
-)
-```
 
-#### Example 2:
-
-```php
-  $list = $employers->getListPage());
-  print_r($list);
-```
-###### Response
-```
-Array ( 
-  [type] => response [total] => 15 
-  [data] => Array ( 
-    [0] => Array ( 
-      [tw_id] => internsgopro_be 
-      [employer_name] => InternsGoPro 
-      [country_code] => BE 
-      [country_name] => Belgium [average_ratings] => 4.2 
-    )
-    [1] => Array ( )
-    ...
-    [14] => Array ( ) 
-  )
-  [page_info] => Array ( 
-    [page] => 1 
-    [total_pages] => 26 
-    [total_records] => 387 
-    [records_per_page] => 25
-  ) 
-) 
-```
-
-#### Example 3:
+#### Example 1: retrieve data from all the employers in a existing page.
 
 ```php
   $list = $employers->getListPage(2));
@@ -187,10 +147,57 @@ Array (
     [records_per_page] => 25
   )
 ) 
-
 ```
 
-#### Example 4:
+
+#### Example 2: call to getListPage() with no page specified.
+
+```php
+  $list = $employers->getListPage());
+  print_r($list);
+```
+###### Response
+Response defaults to the first page.
+
+```
+Array ( 
+  [type] => response [total] => 15 
+  [data] => Array ( 
+    [0] => Array ( 
+      [tw_id] => internsgopro_be 
+      [employer_name] => InternsGoPro 
+      [country_code] => BE 
+      [country_name] => Belgium [average_ratings] => 4.2 
+    )
+    [1] => Array ( )
+    ...
+    [14] => Array ( ) 
+  )
+  [page_info] => Array ( 
+    [page] => 1 
+    [total_pages] => 26 
+    [total_records] => 387 
+    [records_per_page] => 25
+  ) 
+) 
+```
+
+
+#### Example 3: attempt to retrieve employers data from invalid page index
+
+```php
+  $list = $employers->getListPage(0));
+  print_r($list);
+```
+###### Response
+```
+Array ( 
+  [type] => error 
+  [message] => Page cannot be lower than 1.
+)
+```
+
+#### Example 4: attempt to retrieve employers data from non-existent page
 
 ```php
   $list = $employers->getListPage(999));
@@ -214,7 +221,7 @@ Array (
 
 ## [search()](Employers#search)
 
-#### Example 1:
+#### Example 1: retrieve data from a given employer by its employer name. 
 
 ```php
   $search = ['employer_name' => 'InternsGoPro'];
@@ -237,4 +244,21 @@ Array (
     )
   )
 ) 
+```
+
+
+#### Example 2: attempt to retrieve data from a given employer using a non-existent employer name.
+
+```php
+  $search = ['employer_name' => 'NonExistentEmployerName'];
+  $list = $employers->search($search);
+  print_r($list);
+```
+###### Response
+
+```
+Array ( 
+  [type] => error 
+  [message] => Error in API request. Response is empty. 
+)
 ```
