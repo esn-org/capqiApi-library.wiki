@@ -4,7 +4,7 @@
 
 ## [get()](Sectors#get)
 
-#### Example 1:
+#### Example 1: retrieve a list with all sectors.
 
 ```php
   $list = $sectors->get();
