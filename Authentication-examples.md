@@ -24,7 +24,7 @@ Lang of the API is: en
 
 
 ## [getApiNewReviewUrl()](BasicAuth#getapinewreviewurl)
-#### Example N:
+#### Example 1:
 
 ```php
 $res = $auth->getApiNewReviewUrl();
