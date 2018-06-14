@@ -110,7 +110,7 @@ print_r ($res);
 ```
 200
 ```
-The HTTP status code returned in this function follow the HTTP/1.1 standard [Wiki](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+The HTTP status code returned in this function follow the HTTP/1.1 standard ([Wikipedia explanation](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes) )
 
 
 ## getHttpResponseMesagge()
