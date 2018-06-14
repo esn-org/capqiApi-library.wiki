@@ -4,6 +4,8 @@
 * [getApiPartnerId()](#getapipartnerid)
 * [getApiToken()](#getapitoken)
 * [getApiUrl()](#getapiurl)
+* [getHttpCode()](#gethttpcode)
+* [getHttpResponseMesagge()](#gethttpresponsemesagge)
 * [initialize()](#initialize)
 * [isValidAuth()](#isvalidauth)
 
@@ -91,16 +93,49 @@ print_r ($res);
 
 
 ```
-@TODO
+{URL_OF_THE_API}
 ```
 
+## getHttpCode()
+This is mainly a function for debug and/or log purposes
+#### Example 1:
+
+```php
+$res = $auth->getHttpCode();
+print_r ($res);
+```
+###### Response
+
+
+```
+200
+```
+The HTTP status code returned in this function follow the HTTP/1.1 standard [Wiki](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes)
+
+
+## getHttpResponseMesagge()
+This is mainly a function for debug and/or log purposes
+#### Example 1:
+
+```php
+$res = $auth->getHttpResponseMesagge();
+print_r ($res);
+```
+###### Response
+
+
+```
+Logged successfuly using mail/pass via API
+```
+This functions returns a string that can be used for debugging purposes. 
 
 ## [initialize()](BasicAuth#initialize)
 #### Example 1: result of a valid authentication.
 
 ```php
+//The function is not called directly. It has to be initialized from the declaration of the Auth class
 $apiauth = new CapqiAuth();
-$auth    = $apiauth->newAuth(array('email'=> {VALID_EMAIL}, 'password'=> {VALID_PASSWORD}, 'access_token'=>''), 'BasicAuth');
+$auth    = $apiauth->newAuth(array('email'=> {VALID_EMAIL}, 'password'=> {VALID_PASSWORD}), 'BasicAuth');
 var_dump($auth);
 ```
 ###### Response
@@ -126,8 +161,9 @@ object(Capqi\Auth\BasicAuth)[3]
 
 
 ```php
+//The function is not called directly. It has to be initialized from the declaration of the Auth class
 $apiauth = new CapqiAuth();
-$auth    = $apiauth->newAuth(array('email'=> {WRONG_EMAIL}, 'password'=> {WRONG_PASSWORD}, 'access_token'=>''), 'BasicAuth');
+$auth    = $apiauth->newAuth(array('email'=> {WRONG_EMAIL}, 'password'=> {WRONG_PASSWORD}), 'BasicAuth');
 var_dump($auth);
 ```
 ###### Response
@@ -152,8 +188,9 @@ object(Capqi\Auth\BasicAuth)[3]
 #### Example 3: result of an invalid authentication initialized with a not supported language.
 
 ```php
+//The function is not called directly. It has to be initialized from the declaration of the Auth class
 $apiauth = new CapqiAuth();
-$auth    = $apiauth->newAuth(array('email'=> 'VALID_EMAIL', 'password'=> 'VALID_PASSWORD', 'lang' => 'it', 'access_token'=>$at), 'BasicAuth');
+$auth    = $apiauth->newAuth(array('email'=> 'VALID_EMAIL', 'password'=> 'VALID_PASSWORD', 'lang' => 'it'), 'BasicAuth');
 $lang = $auth->getApiLang();
 printf('Lang of the API is: %s', $lang);
 ```
@@ -170,7 +207,7 @@ Lang of the API is: en
 
 ```php
 $apiauth = new CapqiAuth();
-$auth    = $apiauth->newAuth(array('email'=> {VALID_EMAIL}, 'password'=> {VALID_PASSWORD}, 'access_token'=>''), 'BasicAuth');
+$auth    = $apiauth->newAuth(array('email'=> {VALID_EMAIL}, 'password'=> {VALID_PASSWORD}), 'BasicAuth');
 $res = $auth->isValidAuth();
 print_r($res);
 ```
@@ -186,7 +223,7 @@ Authentication is successful
 
 ```php
 $apiauth = new CapqiAuth();
-$auth    = $apiauth->newAuth(array('email'=> {WRONG_EMAIL}, 'password'=> {WRONG_PASSWORD}, 'access_token'=>''), 'BasicAuth');
+$auth    = $apiauth->newAuth(array('email'=> {WRONG_EMAIL}, 'password'=> {WRONG_PASSWORD}), 'BasicAuth');
 $res = $auth->isValidAuth();
 print_r($res);
 ```
