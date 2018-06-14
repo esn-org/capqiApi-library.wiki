@@ -217,6 +217,52 @@ Array (
 
 ## [put()](Employers#put)
 
+
+#### Example 1: insert an employer in the API database
+```php
+  $list = $employers->put('EMPLOYER NAME', SECTOR_ID, 'COUNTRY_CODE'));
+  print_r($list);
+```
+Note:
+* SECTOR_ID has to be a valid sector from the sector getList() endpoint
+* COUNTRY_CODE has to match a valid ISO 3166-1 code (2-letter country codes) ([WIkipedia info](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)) 
+###### Response
+
+```
+Array ( 
+  [type] => response 
+  [total] => 1 
+  [data] => Array ( 
+    [0] => Array ( 
+      [tw_id] => 'TAW_ID'
+      [name] => 'EMPLOYER NAME'
+      [created_at] => yyyy-mm-dd hh:mm:ss 
+      [updated_at] => yyyy-mm-dd hh:mm:ss 
+      [logo_url] => 'url' 
+      [sector_id] => SECTOR_ID 
+      [sector_name] => 'SECTOR NAME'
+      [career_link] => ''
+      [employer_label] => {TYPE_OF_LABEL} (if any) 
+      [employer_label_url] => {URL_TO_LABEL} (if any)
+    ) 
+  ) 
+) 
+```
+
+#### Example 2: insert an employer that is already in the API database
+```php
+  $list = $employers->put('EMPLOYER NAME', SECTOR_ID, 'COUNTRY_CODE'));
+  print_r($list);
+```
+###### Response
+
+```
+Array ( 
+  [type] => error 
+  [message] => Validation failed: Country code for this employer already exists
+) 
+```
+
 ***
 
 ## [search()](Employers#search)
