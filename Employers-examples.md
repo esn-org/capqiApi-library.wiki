@@ -225,7 +225,7 @@ Array (
 ```
 Note:
 * SECTOR_ID has to be a valid sector from the sector getList() endpoint
-* COUNTRY_CODE has to match a valid ISO 3166-1 code (2-letter country codes) ([WIkipedia info](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)) 
+* COUNTRY_CODE has to match a valid ISO 3166-1 code (2-letter country codes) ([Wikipedia info](https://en.wikipedia.org/wiki/ISO_3166-1_alpha-2)) 
 ###### Response
 
 ```
@@ -267,10 +267,76 @@ Array (
 
 ## [search()](Employers#search)
 
-#### Example 1: retrieve data from a given employer by its employer name. 
+#### Example 1: perform a search by employer name. 
 
 ```php
-  $search = ['employer_name' => 'InternsGoPro'];
+  $search = ['employer_name' => 'robusta'];
+  $list = $employers->search($search);
+  print_r($list);
+```
+###### Response
+
+```
+Array ( 
+  [type] => response 
+  [total] => 6 
+  [data] => Array ( 
+    [0] => Array ( 
+      [tw_id] => robusta_eg 
+      [employer_name] => robusta 
+      [country_code] => EG 
+      [country_name] => Egypt 
+      [average_ratings] => 3.7 
+    )
+    [...]
+    [5] => Array ( 
+      [tw_id] => robusta_gb 
+      [employer_name] => robusta 
+      [country_code] => GB 
+      [country_name] => United Kingdom 
+      [average_ratings] => 4.1 
+    ) 
+  )
+) 
+```
+
+
+#### Example 2: perform a search by country code. 
+
+```php
+  $search = ['country_code' => 'FR'];
+  $list = $employers->search($search);
+  print_r($list);
+```
+###### Response
+
+```
+Array ( 
+  [type] => response 
+  [total] => 2 
+  [data] => Array ( 
+    [0] => Array ( 
+      [tw_id] => igp_fr 
+      [employer_name] => IGP 
+      [country_code] => FR 
+      [country_name] => France 
+      [average_ratings] => 4.2 
+    ) 
+    [1] => Array ( 
+      [tw_id] => robusta_fr 
+      [employer_name] => robusta 
+      [country_code] => FR 
+      [country_name] => France 
+      [average_ratings] => 4 
+    ) 
+  )
+) 
+```
+
+#### Example 3: perform a search by employer name and country code. 
+
+```php
+  $search = ['employer_name' => 'robusta', 'country_code' => 'FR'];
   $list = $employers->search($search);
   print_r($list);
 ```
@@ -281,19 +347,18 @@ Array (
   [type] => response 
   [total] => 1 
   [data] => Array (
-    [0] => Array (
-      [tw_id] => internsgopro_be 
-      [employer_name] => InternsGoPro 
-      [country_code] => BE 
-      [country_name] => Belgium 
-      [average_ratings] => 4.2
-    )
+    [0] => Array ( 
+      [tw_id] => robusta_fr 
+      [employer_name] => robusta 
+      [country_code] => FR 
+      [country_name] => France 
+      [average_ratings] => 4 
+    ) 
   )
 ) 
 ```
 
-
-#### Example 2: attempt to retrieve data from a given employer using a non-existent employer name.
+#### Example 4: perform a search by a parameter that will not match any results.
 
 ```php
   $search = ['employer_name' => 'NonExistentEmployerName'];
