@@ -141,7 +141,7 @@ In the [examples page](Employers-examples) you can check how this function is ex
 #### Execution
 
 ```php
-$employers->getListPage();
+$employers->getListPage(PAGE, ITEM);
 ```
 
 #### Response
@@ -240,7 +240,7 @@ In the [examples page](Employers-examples) you can check how this function is ex
 #### Execution
 
 ```php
-$employers->search(['country_code' => 'BE']);
+$employers->search({ARRAY});
 ```
 
 #### Response
