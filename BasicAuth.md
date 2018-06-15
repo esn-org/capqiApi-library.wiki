@@ -41,7 +41,7 @@ $auth->getApiLang();
 String
 ```
 
-In the examples page there is code available for this function
+In the [examples page](Authentication-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -64,7 +64,7 @@ $auth->getApiNewReviewUrl();
 String
 ```
 
-In the examples page there is code available for this function
+In the [examples page](Authentication-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -87,7 +87,7 @@ $auth->getApiMail();
 String
 ```
 
-In the examples page there is code available for this function
+In the [examples page](Authentication-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -110,7 +110,7 @@ $auth->getApiPartnerId();
 String
 ```
 
-In the examples page there is code available for this function
+In the [examples page](Authentication-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -133,7 +133,7 @@ $auth->getApiToken();
 String
 ```
 
-In the examples page there is code available for this function
+In the [examples page](Authentication-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -156,7 +156,7 @@ $auth->getApiUrl();
 String
 ```
 
-In the examples page there is code available for this function
+In the [examples page](Authentication-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -183,7 +183,8 @@ In the examples page there is code available for this function
 $apiAuth = new CapqiAuth();
 $auth    = $apiAuth->newAuth(array('email'=> EMAIL, 'password'=> PASSWORD), 'BasicAuth');
 ```
-Check the [Authentication](Authentication) page for more info
+
+In the [examples page](Authentication-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -206,5 +207,6 @@ $auth->isValidAuth();
 Bool
 ```
 
+In the [examples page](Authentication-examples) you can check how this function is executed with some code snippet
 In the examples page there is code available for this function
 
