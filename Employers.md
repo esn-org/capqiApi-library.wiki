@@ -79,7 +79,7 @@ Structure of each element inside `data` index in the response
 
 If the `id` parameter is missing, then `total` will be 0 and `data` will be empty
 
-In the examples page there is code available for this function
+In the [examples page](Employers-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -119,7 +119,7 @@ Structure of each element inside `data` index in the response
 |country_name|String|
 |average_ratings|Float|
 
-In the examples page there is code available for this function
+In the [examples page](Employers-examples) you can check how this function is executed with some code snippet
 
 
 ***
@@ -165,7 +165,7 @@ Structure of each element inside `data` index in the response
 |country_name|String|
 |average_ratings|Float|
 
-In the examples page there is code available for this function
+In the [examples page](Employers-examples) you can check how this function is executed with some code snippet
 
 ***
 
@@ -218,7 +218,7 @@ Structure of each element inside `data` index in the response
 |employer_label|String\|Empty|
 |employer_label_url|String\|Empty|
 
-In the examples page there is code available for this function
+In the [examples page](Employers-examples) you can check how this function is executed with some code snippet
 
 
 
@@ -267,4 +267,4 @@ Structure of each element inside `data` index in the response
 |average_ratings|Float|
 
 
-In the examples page there is code available for this function
+In the [examples page](Employers-examples) you can check how this function is executed with some code snippet
