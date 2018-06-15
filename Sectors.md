@@ -50,4 +50,4 @@ Structure of each element inside `data` index in the response
 |name|String|
 
 
-In the examples page there is code available for this function
+In the [examples page](Sectors-examples) you can check how this function is executed with some code snippet
